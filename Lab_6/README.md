@@ -17,7 +17,7 @@
 ```bash
 cd Lab_6
 pip install matplotlib
-python task1.py
-python task2.py
-python task3.py
+python z1.py
+python z2.py
+python z3.py
 ```
